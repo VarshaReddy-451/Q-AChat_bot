@@ -6,3 +6,9 @@ ipykernel
 langchain_core
 streamlit
 openai
+langchain-groq
+faiss-cpu
+sentence-transformers
+langchain-text-splitters
+langchain-classic
+pypdf
